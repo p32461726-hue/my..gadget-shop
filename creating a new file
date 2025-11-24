@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>فروش گجت</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+        header {
+            background: #000;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+            font-size: 22px;
+        }
+        .container {
+            width: 90%;
+            max-width: 850px;
+            margin: 30px auto;
+        }
+        .card {
+            background: #fff;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 15px;
+            box-shadow: 0 0 10px #00000020;
+        }
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        .btn {
+            background: #000;
+            color: #fff;
+            padding: 10px 15px;
+            display: inline-block;
+            margin-top: 10px;
+            border-radius: 8px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header>فروش گجت‌های کاربردی و خاص</header>
+
+    <div class="container">
+        <div class="card">
+            <img src="https://via.placeholder.com/600x400" alt="gadget">
+            <h2>نام گجت</h2>
+            <p>توضیح کوتاه درباره محصول. کیفیت بالا، کاربردی و مناسب استفاده روزمره.</p>
+            <a class="btn" href="https://instagram.com/">سفارش در اینستاگرام</a>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/600x400" alt="gadget">
+            <h2>نام گجت دوم</h2>
+            <p>توضیحات محصول دوم. می‌تونی هر چندتا کارت محصول اضافه کنی.</p>
+            <a class="btn" href="https://wa.me/">سفارش واتساپ</a>
+        </div>
+    </div>
+</body>
+</html>
